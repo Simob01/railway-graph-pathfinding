@@ -1,0 +1,17 @@
+{
+  "name": "program3",
+  "version": "1.0.0",
+  "description": "CS 253 Project 3 - Test Track: Ride and Verify",
+  "main": "railway.js",
+  "scripts": {
+    "test": "jest",
+    "coverage": "jest --coverage",
+    "report": "open coverage/lcov-report/index.html"
+  },
+  "author": "Mohammed and Melissa",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-html-reporter": "^3.10.2"
+  }
+}

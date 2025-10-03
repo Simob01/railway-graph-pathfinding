@@ -1,0 +1,19 @@
+npm install --save-dev jest-html-reporter                                                                               
+                                                                                                                        
+create the file jest.config.js and add this to it                                                                       
+                                                                                                                        
+                                                                                                                        
+module.exports = {                                                                                                      
+  reporters: [                                                                                                          
+    "default",                                                                                                          
+    ["jest-html-reporter", {                                                                                            
+      pageTitle: "Test Report",                                                                                         
+      outputPath: "test-report.html",                                                                                   
+      includeFailureMsg: true,                                                                                          
+      includeConsoleLog: true                                                                                           
+    }]                                                                                                                  
+  ]                                                                                                                     
+};                                                                                                                      
+                                                                                                                        
+                                                                                                                        
+run your tests   
